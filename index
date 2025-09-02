@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mi primera web</title>
+  <style>
+    body {
+      font-family: system-ui, Arial, sans-serif;
+      background: #f6f7fb;
+      text-align: center;
+      padding: 2rem;
+    }
+    h1 { color: #2c3e50; }
+    button {
+      background: #3498db;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover { background: #2980b9; }
+  </style>
+</head>
+<body>
+  <h1>¡Hola, mundo! 🌎</h1>
+  <p>Esta es mi primera página web en Render.</p>
+  <button onclick="alert('¡Bienvenido a mi web!')">Haz clic aquí</button>
+</body>
+</html>
